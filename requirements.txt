@@ -7,3 +7,4 @@ pyngrok
 gradio
 requests
 google-genai
+reportlab

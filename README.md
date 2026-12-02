@@ -11,7 +11,7 @@ Facilitar o trabalho de professores na adaptação de conteúdos escolares (como
 * **Resumo em Glosa de Libras:** organiza os conceitos centrais na estrutura tópico-comentário.
 * **Glossário Visual Real:** explica termos e conceitos por meio de exemplos concretos do dia a dia.
 * **Atividades Adaptadas:** ajusta questões para apoiar a compreensão do estudante, incluindo dicas guiadas quando aplicável.
-* **Exportação e Acessibilidade:** permite transferir o material adaptado em `.txt` e integra o widget do **VLibras**.
+* **Exportação e Acessibilidade:** permite transferir o material adaptado em `.txt` e em `.pdf` (com Português L2, glosa de Libras, glossário e atividades) e integra o widget do **VLibras**.
 * **Gestão Docente e Histórico:** reúne painel principal, gestão de planos de aula e histórico de materiais com data e hora configuradas para `America/Sao_Paulo`.
 
 ## 🧩 Estrutura do Repositório
